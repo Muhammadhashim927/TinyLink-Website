@@ -18,6 +18,13 @@
         padding-left: 50px;
         color: rgba(207, 206, 206, 0.753);
       }
+      .navbar a{
+        text-decoration: none;
+
+      }
+      .navbar a:hover{
+        text-decoration: underline;
+      }
       .div{
         color: #dbd9d9;
         font-size: 60px;

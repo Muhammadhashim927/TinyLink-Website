@@ -1,0 +1,88 @@
+.domain-section {
+  padding: 80px 20px;
+  background:#36032b;
+  color: #ffffff;
+  text-align: center;
+  height: 500px;
+}
+body{
+    background-color:#36032b;
+}
+
+.domain-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.domain-container h2 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 0px;
+  margin-top: 80px;
+}
+
+.domain-container p {
+  font-size: 15px;
+  color:#ffffff;
+  margin-bottom: 6px;
+  margin-top: 80px;
+}
+
+.domain-box {
+  display: flex;
+  background:#68053B;
+  border: 1px solid white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.domain-box input {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.domain-box input::placeholder {
+  color:#ffffff;
+}
+
+.domain-box button {
+  padding: 0 22px;
+  background: #ffffff;
+  color: #68053B;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.domain-box button:hover {
+  background: #ffffff;
+}
+
+.domain-note {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color:#ffffff;
+}
+.navbar{
+    color:#ffffff;
+    background-color: rgb(104, 5, 59);
+    height: 30px;
+    font-size: 20px;
+}
+.and{
+    color:#ffffff;
+}
+.input{
+    color:#ffffff;
+}
+
+.paragraph{
+    color: #ffffff;
+}
